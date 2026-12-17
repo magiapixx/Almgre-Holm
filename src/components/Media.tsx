@@ -21,7 +21,7 @@ export function ProductShot({
         src={src}
         width={1200}
         height={1500}
-        alt={label ? "" : `Grey ${kind} fabric study showing folds and weave in studio light`}
+        alt={label ? "" : `${kind} fabric study in soft studio light`}
         loading="lazy"
         decoding="async"
         referrerPolicy="no-referrer"

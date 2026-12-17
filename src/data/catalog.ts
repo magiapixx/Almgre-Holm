@@ -33,22 +33,22 @@ export type CartItem = {
 export const FREE_SHIPPING_THRESHOLD = 400;
 
 export const FABRIC_IMAGES: Record<GKind, string> = {
-  coat: "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=1200&q=85&sat=-100",
-  knit: "https://images.unsplash.com/photo-1636716018705-90400d550a62?auto=format&fit=crop&w=1200&q=85&sat=-100",
-  trouser: "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=1200&q=85&sat=-100",
-  shirt: "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=1200&q=85&sat=-100",
-  scarf: "https://images.unsplash.com/photo-1609803384069-19f3e5a70e75?auto=format&fit=crop&w=1200&q=85&sat=-100",
-  bag: "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1200&q=85&sat=-100",
+  coat: "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?fm=webp&fit=crop&w=1200&q=85",
+  knit: "https://images.unsplash.com/photo-1636716018705-90400d550a62?fm=webp&fit=crop&w=1200&q=85",
+  trouser: "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?fm=webp&fit=crop&w=1200&q=85",
+  shirt: "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?fm=webp&fit=crop&w=1200&q=85",
+  scarf: "https://images.unsplash.com/photo-1609803384069-19f3e5a70e75?fm=webp&fit=crop&w=1200&q=85",
+  bag: "https://images.unsplash.com/photo-1544816155-12df9643f363?fm=webp&fit=crop&w=1200&q=85",
 };
 
 export const SCENE_IMG: Record<SceneK, { src: string; w: number; h: number; pos: string; scale?: number }> = {
-  figure: { src: "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=1200&q=85&sat=-100", w: 1200, h: 1500, pos: "50% 30%" },
-  fjord: { src: "https://images.unsplash.com/photo-1530194381009-673dc213e24f?auto=format&fit=crop&w=1920&q=85&sat=-100", w: 1920, h: 1080, pos: "50% 65%" },
-  birch: { src: "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=1200&q=85&sat=-100", w: 1200, h: 1500, pos: "50% 50%" },
-  stack: { src: "https://images.unsplash.com/photo-1602706294170-1fed8eecd9f9?auto=format&fit=crop&w=1200&q=85&sat=-100", w: 1200, h: 1500, pos: "50% 50%" },
-  detail: { src: "https://images.unsplash.com/photo-1591195854242-8804547cdcab?auto=format&fit=crop&w=1200&q=85&sat=-100", w: 1200, h: 1500, pos: "50% 50%" },
-  window: { src: "https://images.unsplash.com/photo-1792541844474-e49059c13a25?auto=format&fit=crop&w=1200&q=85&sat=-100", w: 1200, h: 1500, pos: "50% 55%" },
-  still: { src: "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=1200&q=85&sat=-100", w: 1200, h: 1500, pos: "50% 55%" },
+  figure: { src: "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?fm=webp&fit=crop&w=1200&q=85", w: 1200, h: 1500, pos: "50% 30%" },
+  fjord: { src: "https://images.unsplash.com/photo-1530194381009-673dc213e24f?fm=webp&fit=crop&w=1920&q=85", w: 1920, h: 1080, pos: "50% 65%" },
+  birch: { src: "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?fm=webp&fit=crop&w=1200&q=85", w: 1200, h: 1500, pos: "50% 50%" },
+  stack: { src: "https://images.unsplash.com/photo-1602706294170-1fed8eecd9f9?fm=webp&fit=crop&w=1200&q=85", w: 1200, h: 1500, pos: "50% 50%" },
+  detail: { src: "https://images.unsplash.com/photo-1591195854242-8804547cdcab?fm=webp&fit=crop&w=1200&q=85", w: 1200, h: 1500, pos: "50% 50%" },
+  window: { src: "https://images.unsplash.com/photo-1792541844474-e49059c13a25?fm=webp&fit=crop&w=1200&q=85", w: 1200, h: 1500, pos: "50% 55%" },
+  still: { src: "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?fm=webp&fit=crop&w=1200&q=85", w: 1200, h: 1500, pos: "50% 55%" },
 };
 
 export const SW = {
@@ -156,7 +156,7 @@ export const LOOKS: { k: SceneK; label: string; cap: string }[] = [
   { k: "birch", label: "Charcoal wool twill falling in raking light", cap: "Look 03, Ström Trouser" },
   { k: "stack", label: "Merino cable knit, draped over a plinth", cap: "Vind Cable Crew" },
   { k: "detail", label: "Close-up of the herringbone weave on the overcoat", cap: "Herringbone, 680 g/m" },
-  { k: "fjord", label: "Wind-sculpted dunes at first light, in monochrome", cap: "Look 01, Råbjerg Mile, 06:40" },
+  { k: "fjord", label: "Wind-sculpted dunes at first light", cap: "Look 01, Råbjerg Mile, 06:40" },
   { k: "window", label: "Ceramics and a dried branch in window light", cap: "Frost Check Scarf" },
   { k: "figure", label: "Charcoal herringbone wool, studio light", cap: "Look 07" },
   { k: "still", label: "Vegetable-tanned black leather, close-up", cap: "Båt Tote" },
